@@ -3,6 +3,9 @@
   "Enabled": true,
   // Extra lines in the server console (time base, buffs ending, buffs not added).
   "Debug": true,
+  // Name this server uses in MySQL. Blank = the server's session name (recommended).
+  // Only set it if two servers share a session name. Every server must have a different name.
+  "ServerName": "",
 
   // One database shared by EVERY server (PvP and PvE). Tables are made automatically.
   "MySQL": {
