@@ -1,7 +1,6 @@
 {
   "Enabled": true,
   "Debug": true,
-  "ServerName": "",
 
   "MySQL": {
     "Host": "127.0.0.1",
@@ -11,7 +10,6 @@
     "Database": ""
   },
 
-  "WebhookUrl": "",
   "PollSeconds": 15,
   "ChatAnnounce": true,
   "PlayerCommand": "/buffs",

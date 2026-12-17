@@ -3,9 +3,6 @@
   "Enabled": true,
   // Extra lines in the server console (time base, buffs ending, buffs not added).
   "Debug": true,
-  // How this server is named in MySQL and Discord. Blank = the server's session name.
-  // Every server must have a DIFFERENT name.
-  "ServerName": "",
 
   // One database shared by EVERY server (PvP and PvE). Tables are made automatically.
   "MySQL": {
@@ -19,8 +16,6 @@
   // World buff scaling (WorldBuffScalingEfficacy / EnableWorldBuffScaling) comes from the
   // server that EARNED the buff (Genesis 2) and is used on every server, so a buff works
   // exactly as it does on Genesis 2.
-  // Discord: posted by the server where a mission earns a buff (what it does, stacks, how long).
-  "WebhookUrl": "",
   // How often (seconds) each server checks for new buffs. Minimum 5.
   "PollSeconds": 15,
   // Tell players in chat when a buff from another server becomes active here.
