@@ -15,9 +15,9 @@ This plugin shares those buffs with **every server in the cluster**:
 2. Create one MySQL database for all servers and fill in `MySQL` in `config.json`. Tables are created automatically.
 3. Each server is identified by its session name automatically.
 
-## Notifications
-- When a buff from Genesis 2 becomes active, every player gets a short pop-up and chat line: "Genesis 2 World Buff activated! Type /buffs to see what was added."
-- At login, if buffs are active, players get a short pop-up pointing to `/buffs`.
+## Notifications (chat)
+- When a Genesis 2 mission activates a world buff, everyone on every server gets one chat line: "Genesis 2 World Buff activated! Type /buffs to see what was added."
+- At login, if world buffs are active, the player gets one chat line pointing to `/buffs`.
 
 ## Commands
 - `/buffs` (players): every active world buff with time left and what it does.
