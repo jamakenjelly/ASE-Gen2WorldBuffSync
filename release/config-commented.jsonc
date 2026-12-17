@@ -1,0 +1,31 @@
+{
+  // Turn the plugin on or off.
+  "Enabled": true,
+  // Extra lines in the server console (time base, buffs ending, buffs not added).
+  "Debug": true,
+  // How this server is named in MySQL and Discord. Blank = the server's session name.
+  // Every server must have a DIFFERENT name.
+  "ServerName": "",
+
+  // One database shared by EVERY server (PvP and PvE). Tables are made automatically.
+  "MySQL": {
+    "Host": "127.0.0.1",
+    "Port": 3306,
+    "User": "",
+    "Password": "",
+    "Database": ""
+  },
+
+  // Discord: posted by the server where a mission earns a buff (what it does, stacks, how long).
+  "WebhookUrl": "",
+  // How often (seconds) each server checks for new buffs. Minimum 5.
+  "PollSeconds": 15,
+  // Tell players in chat when a buff from another server becomes active here.
+  "ChatAnnounce": true,
+  // Player command listing active world buffs and time left.
+  "PlayerCommand": "/buffs",
+  // Buff IDs never copied to other servers, e.g. ["HEXREWARD_UP_HARD"].
+  // Gen2-only buffs (mutagen, asteroids, canoe skins) are never copied anyway.
+  // Console command "worldbuffsync.list" writes every buff ID and its effects to the log.
+  "NeverShare": []
+}
