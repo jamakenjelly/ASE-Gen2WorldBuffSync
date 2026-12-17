@@ -7,6 +7,7 @@ This plugin shares those buffs with **every server in the cluster**:
 - The server where a mission earns a buff saves it to MySQL and posts it to Discord (what it does, stacks, how long).
 - Every other server adds the same buff, same strength and stacks, and it **ends at the same moment** everywhere.
 - Buffs are added with ARK's own world-buff function, so the game's rules apply on every map: a stronger buff replaces a weaker one, a weaker one can't replace a stronger one, repeats stack up to the limit.
+- Uses **Genesis 2's world buff scaling** (WorldBuffScalingEfficacy) on every server, so a buff works exactly as it does on Genesis 2.
 - Gen2-only buffs (mutagen, asteroids, canoe skins) stay on Genesis 2.
 
 ## Install

@@ -16,6 +16,9 @@
     "Database": ""
   },
 
+  // World buff scaling (WorldBuffScalingEfficacy / EnableWorldBuffScaling) comes from the
+  // server that EARNED the buff (Genesis 2) and is used on every server, so a buff works
+  // exactly as it does on Genesis 2.
   // Discord: posted by the server where a mission earns a buff (what it does, stacks, how long).
   "WebhookUrl": "",
   // How often (seconds) each server checks for new buffs. Minimum 5.
