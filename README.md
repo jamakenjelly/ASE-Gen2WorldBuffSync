@@ -16,8 +16,8 @@ This plugin shares those buffs with **every server in the cluster**:
 3. Each server is identified by its session name automatically.
 
 ## Notifications
-- When a buff from Genesis 2 becomes active, every player gets an on-screen pop-up and a chat line: name, strength, time left and what it does.
-- At login, players see a pop-up listing all active world buffs with descriptions.
+- When a buff from Genesis 2 becomes active, every player gets a short pop-up and chat line: "Genesis 2 World Buff activated! Type /buffs to see what was added."
+- At login, if buffs are active, players get a short pop-up pointing to `/buffs`.
 
 ## Commands
 - `/buffs` (players): every active world buff with time left and what it does.

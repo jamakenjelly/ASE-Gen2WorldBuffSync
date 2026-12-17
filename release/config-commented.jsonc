@@ -21,12 +21,12 @@
   // exactly as it does on Genesis 2.
   // How often (seconds) each server checks for new buffs. Minimum 5.
   "PollSeconds": 15,
-  // Tell players in chat when a buff from another server becomes active here (with its description).
+  // Chat line when a buff from Genesis 2 becomes active here (same short message).
   "ChatAnnounce": true,
   // On-screen pop-up for everyone when a buff from Genesis 2 becomes active here:
-  // name, strength, time left and description.
+  // "Genesis 2 World Buff activated! Type /buffs to see what was added."
   "Popup": true,
-  // On-screen list of all active world buffs (with descriptions) when a player logs in.
+  // Pop-up at login when world buffs are active: "Genesis 2 World Buffs are active. Type /buffs to see them."
   "LoginPopup": true,
   // How long the pop-ups stay on screen (seconds).
   "PopupSeconds": 12,
