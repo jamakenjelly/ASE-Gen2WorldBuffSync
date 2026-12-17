@@ -22,7 +22,7 @@
   // How often (seconds) each server checks for new buffs. Minimum 5.
   "PollSeconds": 15,
   // One chat line to every player 13 seconds after they join the map:
-  // "Use /buffs to see what Genesis 2 mission buffs are activated across the cluster."
+  // "Use /buffs to see which Gen2 Cluster Buffs are active."
   // No message is sent when a mission is completed, so nobody is told a mission was done.
   "LoginMessage": true,
   // Wait this long after login before sending it, so the player's screen has loaded.

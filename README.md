@@ -16,11 +16,11 @@ This plugin shares those buffs with **every server in the cluster**:
 3. Each server is identified by its session name automatically.
 
 ## Notifications (chat)
-- 13 seconds after joining a map, each player gets one line: "Use /buffs to see what Genesis 2 mission buffs are activated across the cluster."
+- 13 seconds after joining a map, each player gets one line: "Use /buffs to see which Gen2 Cluster Buffs are active."
 - No message is sent when a mission is completed, so nobody is told a mission was done - players check `/buffs`.
 
 ## Commands
-- `/buffs` (players): every active Genesis 2 World Buff - the mission, its hardness (Gamma easy / Beta medium / Alpha hard), the effect and what it does, and time left.
+- `/buffs` (players): every active Gen2 Cluster Buff - the mission, its hardness (Gamma easy / Beta medium / Alpha hard), the effect and what it does, and time left.
 - `gen2worldbuffsync.list` (console): writes every world buff, its strength, duration and effects to the log.
 
 See `config-commented.jsonc` for all settings.
