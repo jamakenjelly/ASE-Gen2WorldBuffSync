@@ -29,6 +29,16 @@
   "LoginMessageDelaySeconds": 13,
   // Player command listing active world buffs and time left.
   "PlayerCommand": "/buffs",
+  // Genesis 2 buffs that only work on Gen2 (mutagen bulbs, space asteroids) are
+  // swapped on other maps for a normal server setting with a similar effect, for
+  // as long as the buff lasts on Gen2. Scaled by Gen2's world buff scaling, same
+  // as real world buffs. Setting = any AShooterGameMode rate (e.g. XPMultiplier).
+  // Bonus: 2.0 = double, 0.8 = 20% less.
+  "Equivalents": [
+    { "BuffPrefix": "MUTAGENDELAY_", "Setting": "ResourcesRespawnPeriodMultiplier", "Bonus": 0.8, "Description": "Resources respawn 20% faster" },
+    { "BuffPrefix": "ASTEROIDCRATES_", "Setting": "SupplyCrateLootQualityMultiplier", "Bonus": 1.15, "Description": "Supply crate loot quality +15%" },
+    { "BuffPrefix": "ASTEROIDRESOURCE_", "Setting": "HarvestAmountMultiplier", "Bonus": 2.0, "Description": "Harvest amount doubled" }
+  ],
   // Buff IDs never copied to other servers, e.g. ["HEXREWARD_UP_HARD"].
   // Gen2-only buffs (mutagen, asteroids, canoe skins) are never copied anyway.
   // Console command "gen2worldbuffsync.list" writes every buff ID and its effects to the log.

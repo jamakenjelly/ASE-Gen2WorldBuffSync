@@ -15,5 +15,10 @@
   "LoginMessage": true,
   "LoginMessageDelaySeconds": 13,
   "PlayerCommand": "/buffs",
+  "Equivalents": [
+    { "BuffPrefix": "MUTAGENDELAY_", "Setting": "ResourcesRespawnPeriodMultiplier", "Bonus": 0.8, "Description": "Resources respawn 20% faster" },
+    { "BuffPrefix": "ASTEROIDCRATES_", "Setting": "SupplyCrateLootQualityMultiplier", "Bonus": 1.15, "Description": "Supply crate loot quality +15%" },
+    { "BuffPrefix": "ASTEROIDRESOURCE_", "Setting": "HarvestAmountMultiplier", "Bonus": 2.0, "Description": "Harvest amount doubled" }
+  ],
   "NeverShare": []
 }
