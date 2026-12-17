@@ -15,8 +15,12 @@ This plugin shares those buffs with **every server in the cluster**:
 2. Create one MySQL database for all servers and fill in `MySQL` in `config.json`. Tables are created automatically.
 3. Each server is identified by its session name automatically.
 
+## Notifications
+- When a buff from Genesis 2 becomes active, every player gets an on-screen pop-up and a chat line: name, strength, time left and what it does.
+- At login, players see a pop-up listing all active world buffs with descriptions.
+
 ## Commands
-- `/buffs` (players): active world buffs and time left.
+- `/buffs` (players): every active world buff with time left and what it does.
 - `gen2worldbuffsync.list` (console): writes every world buff, its strength, duration and effects to the log.
 
 See `config-commented.jsonc` for all settings.

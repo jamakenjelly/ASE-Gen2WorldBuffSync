@@ -21,8 +21,17 @@
   // exactly as it does on Genesis 2.
   // How often (seconds) each server checks for new buffs. Minimum 5.
   "PollSeconds": 15,
-  // Tell players in chat when a buff from another server becomes active here.
+  // Tell players in chat when a buff from another server becomes active here (with its description).
   "ChatAnnounce": true,
+  // On-screen pop-up for everyone when a buff from Genesis 2 becomes active here:
+  // name, strength, time left and description.
+  "Popup": true,
+  // On-screen list of all active world buffs (with descriptions) when a player logs in.
+  "LoginPopup": true,
+  // How long the pop-ups stay on screen (seconds).
+  "PopupSeconds": 12,
+  // Wait this long after login before showing the list, so the player's screen has loaded.
+  "LoginPopupDelaySeconds": 15,
   // Player command listing active world buffs and time left.
   "PlayerCommand": "/buffs",
   // Buff IDs never copied to other servers, e.g. ["HEXREWARD_UP_HARD"].

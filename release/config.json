@@ -13,6 +13,10 @@
 
   "PollSeconds": 15,
   "ChatAnnounce": true,
+  "Popup": true,
+  "LoginPopup": true,
+  "PopupSeconds": 12,
+  "LoginPopupDelaySeconds": 15,
   "PlayerCommand": "/buffs",
   "NeverShare": []
 }
