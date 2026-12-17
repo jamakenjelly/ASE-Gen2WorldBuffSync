@@ -1,5 +1,5 @@
 {
-  "FullName": "WorldBuffSync",
+  "FullName": "Gen2WorldBuffSync",
   "Description": "Genesis 2 mission world buffs (XP, taming, harvesting, breeding, damage...) shared with every server in the cluster, with the same strength, stacks and end time.",
   "Version": 1.0,
   "MinApiVersion": 3.56,

@@ -27,6 +27,6 @@
   "PlayerCommand": "/buffs",
   // Buff IDs never copied to other servers, e.g. ["HEXREWARD_UP_HARD"].
   // Gen2-only buffs (mutagen, asteroids, canoe skins) are never copied anyway.
-  // Console command "worldbuffsync.list" writes every buff ID and its effects to the log.
+  // Console command "gen2worldbuffsync.list" writes every buff ID and its effects to the log.
   "NeverShare": []
 }
