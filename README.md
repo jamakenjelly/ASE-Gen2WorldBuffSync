@@ -20,6 +20,7 @@ This plugin shares those buffs with **every server in the cluster**:
 - No message is sent when a mission is completed, so nobody is told a mission was done - players check `/buffs`.
 
 ## Commands
+- `gen2worldbuffsync.rates` (console/admin): current XP, taming, harvest, crop, breeding, damage, drain and loot rates on this map.
 - `/buffs` (players): every active Gen2 Cluster Buff - the mission, its hardness (Gamma easy / Beta medium / Alpha hard), the effect and what it does, and time left.
 - `gen2worldbuffsync.list` (console): writes every world buff, its strength, duration and effects to the log.
 
