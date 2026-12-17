@@ -12,9 +12,8 @@
   },
 
   "PollSeconds": 15,
-  "ChatAnnounce": true,
   "LoginMessage": true,
-  "LoginMessageDelaySeconds": 15,
+  "LoginMessageDelaySeconds": 13,
   "PlayerCommand": "/buffs",
   "NeverShare": []
 }

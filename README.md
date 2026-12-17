@@ -16,8 +16,8 @@ This plugin shares those buffs with **every server in the cluster**:
 3. Each server is identified by its session name automatically.
 
 ## Notifications (chat)
-- When a Genesis 2 mission activates a world buff, everyone on every server gets one chat line: "Genesis 2 World Buff activated! Type /buffs to see what was added."
-- At login, if world buffs are active, the player gets one chat line pointing to `/buffs`.
+- 13 seconds after joining a map, each player gets one line: "Use /buffs to see what Genesis 2 mission buffs are activated across the cluster."
+- No message is sent when a mission is completed, so nobody is told a mission was done - players check `/buffs`.
 
 ## Commands
 - `/buffs` (players): every active Genesis 2 World Buff - the mission, its hardness (Gamma easy / Beta medium / Alpha hard), the effect and what it does, and time left.
