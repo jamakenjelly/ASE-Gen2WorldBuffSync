@@ -20,7 +20,7 @@ This plugin shares those buffs with **every server in the cluster**:
 - At login, if world buffs are active, the player gets one chat line pointing to `/buffs`.
 
 ## Commands
-- `/buffs` (players): every active world buff with time left and what it does.
+- `/buffs` (players): every active Genesis 2 World Buff - the mission, its hardness (Gamma easy / Beta medium / Alpha hard), the effect and what it does, and time left.
 - `gen2worldbuffsync.list` (console): writes every world buff, its strength, duration and effects to the log.
 
 See `config-commented.jsonc` for all settings.
